@@ -1,0 +1,17 @@
+{
+  "name": "uxd-onboarding-progressive-disclosure",
+  "displayName": "Progressive Disclosure Patterns for Complex Workflows and Settings (Áp dụng Progressive Disclosure cho quy trình và cài đặt phức tạp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-onboarding-progressive-disclosure",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Progressive Disclosure Patterns for Complex Workflows and Settings | Áp dụng Progressive Disclosure cho quy trình và cài đặt phức tạp - Thiết kế luồng làm quen theo từng giai đoạn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-onboarding-progressive-disclosure (Áp dụng Progressive Disclosure cho quy trình và cài đặt phức tạp) to my current task",
+    "Validate inputs and checklist for uxd-onboarding-progressive-disclosure"
+  ]
+}
